@@ -10,6 +10,12 @@ def explain_trade(trade):
     Explain this trade in simple terms:
 
     {trade}
+    Provide a clear rationale for why this trade is recommended, including the market conditions and technical 
+    indicators that support it. Also, mention any potential risks or considerations that a trader should be aware 
+    of when executing this trade.
+
+    answer in 3-4 sentences maximum.
+    with simple language and no technical jargon. Make it easy for a beginner to understand the reasoning behind this trade suggestion.
     """
 
     response = client.chat.completions.create(

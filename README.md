@@ -19,3 +19,6 @@ Reason (AI explanation)
 # To run the API, use the command:
 # uv run uvicorn src.api:app --reload
 # 1. Swagger UI (BEST) Open this 👇  http://127.0.0.1:8000/docs
+
+# To run the application, use the command: From cmd prompt
+# uv run python -m src.main
